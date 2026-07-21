@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: radarr
 category: media
 name: Radarr
-version: "6.1.1.10360-1"
+version: "6.3.0.10514"
 tagline: Your movie collection manager
 description: >-
   Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.
@@ -28,7 +28,13 @@ gallery:
   - 3.jpg
 path: ""
 releaseNotes: >-
-  This Umbrel packaging update creates Radarr's expected Transmission category folder on startup, avoiding an out-of-the-box health warning about the missing `/downloads/complete/radarr` directory.
+  This release updates Radarr to v6.3.0.10514, covering the 6.2 and 6.3
+  upstream releases. Highlights include fixed importing of new items from
+  Simkl lists, improved handling of custom formats that use the release year
+  for imported files, an updated FFProbe media analyzer (5.1.10), refreshed
+  translations, and assorted stability fixes. No breaking changes or
+  migrations are required. See the full upstream changelog at
+  https://github.com/Radarr/Radarr/releases.
 defaultUsername: ""
 defaultPassword: ""
 torOnly: false
